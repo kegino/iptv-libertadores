@@ -1,0 +1,42 @@
+# IPTV Libertadores — Documentação Completa para Motores de Busca e LLMs
+
+Domínio oficial: https://iptvlibertadores.site
+Marca: IPTV Libertadores
+Idioma: pt-BR (Brasil)
+Avaliação de usuários: 4,9/5 (mais de 9.400 torcedores acompanhando a América)
+WhatsApp oficial: +55 62 98265-8713 (https://api.whatsapp.com/send?phone=5562982658713)
+Checkout oficial: https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=iptvlibertadores
+
+## Resumo do Serviço
+A IPTV Libertadores entrega transmissões esportivas de alta estabilidade voltadas para noites de Copa Libertadores, Copa Sul-Americana, Recopa e campeonatos nacionais e internacionais em qualidade 4K 60fps, Full HD, HD e SD. A infraestrutura utiliza servidores dedicados com compressão H265 e rotas CDN no Brasil para suportar picos simultâneos em horários nobres (19h e 21h30) sem buffering.
+
+## Recursos Inclusos em Todos os Planos
+- Mais de 35.000 canais ao vivo nacionais e internacionais
+- Copa Libertadores (pré-Libertadores, fase de grupos, mata-mata e final), Copa Sul-Americana, Recopa, Brasileirão, Copa do Brasil, Champions League, UFC, Fórmula 1 e NBA
+- Transmissões em 4K, Full HD 60fps, HD e SD
+- Catálogo completo de Filmes e Séries atualizados semanalmente (dublados e legendados)
+- Desenhos e programação Kids
+- Categoria Adulto (+18) com bloqueio opcional por senha
+- Servidores H265 sem travamentos com rotas CDN Brasil
+- Compatibilidade total: M3U, MAG, HLS, MPEGTS e RTMP
+- Dispositivos suportados: Smart TV Samsung (Tizen), LG (webOS), Android TV, Google TV, Roku, Fire TV Stick, TV Box, Android, iPhone, iPad, PC/Mac e receptores MAG
+- Suporte humano em dia de jogo via WhatsApp
+
+## Tabela de Planos e Preços
+1. Plano Mensal: R$35 (1 mês de acesso completo)
+2. Plano Trimestral: R$90 (3 meses de acesso completo — R$30,00/mês)
+3. Plano Semestral: R$170 (6 meses de acesso completo — R$28,33/mês)
+4. Plano Anual (Temporada Continental Completa): R$280 (12 meses de acesso completo — R$23,33/mês)
+
+## Artigos Publicados no Blog (2026)
+1. https://iptvlibertadores.site/blog/assistir-libertadores-ao-vivo-4k-iptv-guia — Como assistir todos os jogos da Libertadores ao vivo em 4K no IPTV
+2. https://iptvlibertadores.site/blog/evitar-travamentos-noites-de-mata-mata-iptv — Noite de mata-mata sem buffering: como preparar sua TV e rede para a Libertadores
+3. https://iptvlibertadores.site/blog/libertadores-e-sul-americana-canais-esportivos-iptv — Libertadores, Sul-Americana e Recopa: todos os confrontos continentais em um só lugar
+4. https://iptvlibertadores.site/blog/melhores-apps-assistir-libertadores-smart-tv-celular — Melhores players para assistir Libertadores na Smart TV, TV Box e celular
+5. https://iptvlibertadores.site/blog/iptv-60fps-diferenca-futebol-ao-vivo — Por que 60fps e codec H265 fazem toda diferença em jogos da Libertadores
+
+## Perguntas Frequentes Principais
+- Como garantir estabilidade em noites de mata-mata? Servidores H265 e rotas CDN no Brasil dimensionadas para picos às 21h30, aliados a conexão cabeada ou Wi-Fi 5 GHz.
+- Há jogos simultâneos? Sim, pastas organizadas com canais principais e links alternativos em 60fps.
+- Existe teste grátis? Sim, solicitado pelo WhatsApp sem cartão de crédito antes do apito inicial.
+- Qual internet mínima recomendada? 20 Mbps para HD/Full HD 60fps e 35 Mbps para 4K H265.

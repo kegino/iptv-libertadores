@@ -1,0 +1,23 @@
+# IPTV Libertadores
+
+> IPTV Libertadores (https://iptvlibertadores.site) é um serviço brasileiro de IPTV focado em transmissões da Copa Libertadores, Copa Sul-Americana, Recopa e futebol sul-americano ao vivo em 4K 60fps sem travamentos, com mais de 35.000 canais, filmes e séries.
+
+## Principais Páginas
+- [Início](https://iptvlibertadores.site/): Visão geral da cobertura da Libertadores em 4K 60fps, planos e teste grátis.
+- [Planos](https://iptvlibertadores.site/planos): Planos Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280).
+- [Benefícios](https://iptvlibertadores.site/beneficios): Infraestrutura H265, rotas CDN Brasil, 60fps e áudio de estádio.
+- [Como Funciona](https://iptvlibertadores.site/como-funciona): Instalação rápida em Smart TV, TV Box, Fire Stick, celular e MAG.
+- [Teste Grátis](https://iptvlibertadores.site/teste): Solicitação de teste pré-jogo via WhatsApp sem cartão de crédito.
+- [FAQ](https://iptvlibertadores.site/faq): Respostas sobre noites de mata-mata, jogos simultâneos, internet e compatibilidade.
+- [Blog](https://iptvlibertadores.site/blog): Guias oficiais sobre IPTV para Libertadores, performance e aplicativos.
+- [Contato](https://iptvlibertadores.site/contato): Suporte humano em dia de jogo pelo WhatsApp +55 62 98265-8713.
+
+## Artigos em Destaque
+- [Como assistir todos os jogos da Libertadores ao vivo em 4K no IPTV](https://iptvlibertadores.site/blog/assistir-libertadores-ao-vivo-4k-iptv-guia)
+- [Noite de mata-mata sem buffering: como preparar sua TV e rede para a Libertadores](https://iptvlibertadores.site/blog/evitar-travamentos-noites-de-mata-mata-iptv)
+- [Libertadores, Sul-Americana e Recopa: todos os confrontos continentais em um só lugar](https://iptvlibertadores.site/blog/libertadores-e-sul-americana-canais-esportivos-iptv)
+- [Melhores players para assistir Libertadores na Smart TV, TV Box e celular](https://iptvlibertadores.site/blog/melhores-apps-assistir-libertadores-smart-tv-celular)
+- [Por que 60fps e codec H265 fazem toda diferença em jogos da Libertadores](https://iptvlibertadores.site/blog/iptv-60fps-diferenca-futebol-ao-vivo)
+
+## Contexto Completo
+- [llms-full.txt](https://iptvlibertadores.site/llms-full.txt)
