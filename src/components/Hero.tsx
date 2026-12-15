@@ -82,7 +82,7 @@ export function Hero() {
 
         {/* Championship Social Proof Badge */}
         <div className="mt-8 inline-flex flex-wrap items-center justify-center gap-3 rounded-2xl border border-white/10 bg-[#070B19]/75 px-5 py-2.5 backdrop-blur-md">
-          <div className="flex items-center gap-1 text-[#F59E0B]" aria-label="Avaliação 4,9 de 5 estrelas">
+          <div className="flex items-center gap-1 text-[#F59E0B]" role="img" aria-label="Avaliação 4,9 de 5 estrelas">
             {Array.from({ length: 5 }).map((_, idx) => (
               <Star key={idx} className="size-4 fill-[#F59E0B] text-[#F59E0B]" aria-hidden="true" />
             ))}

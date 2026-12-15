@@ -91,7 +91,7 @@ export function SiteFooter() {
       <div className="border-t border-white/5">
         <div className="container-page flex flex-col items-center justify-between gap-2 py-6 text-center text-xs text-[#94A3B8] sm:flex-row">
           <p>© {year} IPTV Libertadores. Todos os direitos reservados.</p>
-          <p className="text-[#64748B]">
+          <p className="text-[#94A3B8]">
             iptvlibertadores.site • Transmissões em 4K 60fps com rotas CDN Brasil
           </p>
         </div>

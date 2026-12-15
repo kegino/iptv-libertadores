@@ -43,7 +43,6 @@ export function SiteHeader() {
         <Link
           to="/"
           className="group flex items-center gap-3 focus-visible:outline-none"
-          aria-label="IPTV Libertadores — Página Inicial"
         >
           <img
             src="/logo.webp"
