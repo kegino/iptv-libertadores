@@ -78,7 +78,7 @@ export function SiteFooter() {
           <div className="mt-6 rounded-xl border border-[#F59E0B]/20 bg-[#10172E]/70 p-4">
             <div className="flex items-center gap-2 text-xs font-bold text-[#F59E0B]">
               <Trophy className="size-4" aria-hidden="true" />
-              <span>Avaliação 4,9/5 entre torcedores</span>
+              <span>Avaliação 4,7/5 em 9.175 avaliações de torcedores</span>
             </div>
             <p className="mt-1.5 flex items-center gap-1.5 text-xs text-[#94A3B8]">
               <ShieldCheck className="size-4 shrink-0 text-[#38BDF8]" aria-hidden="true" />

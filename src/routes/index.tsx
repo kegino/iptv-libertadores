@@ -111,6 +111,13 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "IPTV Libertadores" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: "4.7",
+            reviewCount: "9175",
+            bestRating: "5",
+            worstRating: "1",
+          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",

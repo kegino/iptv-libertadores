@@ -83,9 +83,9 @@ export function Hero() {
         {/* Championship Social Proof Badge */}
         <div className="mt-8 inline-flex flex-wrap items-center justify-center gap-3 rounded-2xl border border-white/10 bg-[#070B19]/75 px-5 py-2.5 backdrop-blur-md">
           
-          <span className="font-display text-sm font-bold text-[#F8FAFC]">4,9/5</span>
+          <span className="font-display text-sm font-bold text-[#F8FAFC]">4,7/5</span>
           <span className="text-xs font-medium text-[#94A3B8] sm:text-sm">
-            2 telas simultâneas inclusas e teste grátis de 4 horas sem cartão</span>
+            9.175 avaliações de torcedores · 2 telas simultâneas e teste grátis de 4 horas sem cartão</span>
         </div>
       </div>
 
