@@ -40,7 +40,7 @@ export const PLANS: Plan[] = [
     id: "trimestral",
     name: "Trimestral",
     price: "R$100",
-    perMonth: "R$30,00/mês",
+    perMonth: "R$33,33/mês",
     period: "3 meses de acesso completo",
     keyword: "Plano Trimestral IPTV Libertadores",
   },
