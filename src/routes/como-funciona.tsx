@@ -14,7 +14,7 @@ const STEPS = [
   {
     n: "01",
     t: "Solicite o teste ou escolha seu plano",
-    d: "Você pode testar gratuitamente antes do jogo ou escolher direto entre os planos Mensal (R$35), Trimestral (R$90), Semestral (R$170) ou Anual (R$280).",
+    d: "Você pode testar gratuitamente antes do jogo ou escolher direto entre os planos Mensal (R$35), Trimestral (R$100), Semestral (R$170) ou Anual (R$300).",
   },
   {
     n: "02",

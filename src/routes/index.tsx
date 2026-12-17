@@ -10,8 +10,8 @@ import {
   ArrowRight,
   Radio,
   ShieldCheck,
-  Clock,
-} from "lucide-react";
+  Clock
+        } from "lucide-react";
 import { canonicalUrl, pageMeta, SITE_URL } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -31,33 +31,33 @@ const ADVANTAGES = [
   {
     icon: Trophy,
     title: "Fase de Grupos até a Final",
-    desc: "Cobertura integral da pré-Libertadores, rodadas simultâneas de grupos, mata-mata, semifinais e a grande decisão continental.",
-  },
+    desc: "Cobertura integral da pré-Libertadores, rodadas simultâneas de grupos, mata-mata, semifinais e a grande decisão continental."
+        },
   {
     icon: Globe2,
     title: "Sul-Americana & Recopa",
-    desc: "Todos os duelos da Copa Sul-Americana, Recopa e ligas sul-americanas em pastas organizadas para encontrar seu jogo em segundos.",
-  },
+    desc: "Todos os duelos da Copa Sul-Americana, Recopa e ligas sul-americanas em pastas organizadas para encontrar seu jogo em segundos."
+        },
   {
     icon: Zap,
     title: "Estabilidade em Noite de Mata-Mata",
-    desc: "Servidores H265 com rotas CDN no Brasil preparados para os picos de terça, quarta e quinta às 21h30, sem buffering na hora do gol.",
-  },
+    desc: "Servidores H265 com rotas CDN no Brasil preparados para os picos de terça, quarta e quinta às 21h30, sem buffering na hora do gol."
+        },
   {
     icon: Volume2,
     title: "Áudio Estádio & Narração",
-    desc: "Sinal limpo em 60fps com narração em português, opções alternativas de áudio e imersão de arquibancada na sua TV.",
-  },
+    desc: "Sinal limpo em 60fps com narração em português, opções alternativas de áudio e imersão de arquibancada na sua TV."
+        },
   {
     icon: Smartphone,
     title: "Multi-dispositivos",
-    desc: "Rode em Smart TV Samsung, LG, Android TV, Roku, Fire Stick, TV Box, celular Android, iPhone, computador e receptor MAG.",
-  },
+    desc: "Rode em Smart TV Samsung, LG, Android TV, Roku, Fire Stick, TV Box, celular Android, iPhone, computador e receptor MAG."
+        },
   {
     icon: Film,
     title: "Filmes e Séries completos",
-    desc: "Além de todo o futebol, curta mais de 35.000 canais ao vivo, lançamentos de cinema, séries dubladas e legendadas, kids e adulto (+18).",
-  },
+    desc: "Além de todo o futebol, curta mais de 35.000 canais ao vivo, lançamentos de cinema, séries dubladas e legendadas, kids e adulto (+18)."
+        },
 ];
 
 const CONTINENTAL_HIGHLIGHTS = [
@@ -72,20 +72,20 @@ const PRE_MATCH_STEPS = [
     n: "01",
     tag: "Antes da bola rolar",
     title: "Teste antes do apito inicial",
-    desc: "Chame no WhatsApp, peça seu teste grátis sem cartão e valide a imagem 4K 60fps nos canais esportivos antes do jogo começar.",
-  },
+    desc: "Chame no WhatsApp, peça seu teste grátis sem cartão e valide a imagem 4K 60fps nos canais esportivos antes do jogo começar."
+        },
   {
     n: "02",
     tag: "Instalação guiada",
     title: "Configure em minutos na TV ou celular",
-    desc: "Nosso time indica o melhor player para sua Smart TV, TV Box ou smartphone e acompanha a ativação da sua lista M3U passo a passo.",
-  },
+    desc: "Nosso time indica o melhor player para sua Smart TV, TV Box ou smartphone e acompanha a ativação da sua lista M3U passo a passo."
+        },
   {
     n: "03",
     tag: "Glória Eterna ao vivo",
     title: "Viva cada noite de Libertadores sem travar",
-    desc: "Escolha seu plano a partir de R$35 e acompanhe da fase de grupos até a final continental com suporte humano em dia de jogo.",
-  },
+    desc: "Escolha seu plano a partir de R$35 e acompanhe da fase de grupos até a final continental com suporte humano em dia de jogo."
+        },
 ];
 
 export const Route = createFileRoute("/")({
@@ -94,8 +94,8 @@ export const Route = createFileRoute("/")({
       title: TITLE,
       description: DESCRIPTION,
       path: "/",
-      image: "/og-image.webp",
-    }),
+      image: "/og-image.webp"
+        }),
     links: [
       { rel: "canonical", href: canonicalUrl("/") },
       { rel: "preload", as: "image", href: heroBg, fetchpriority: "high" } as any,
@@ -111,17 +111,11 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "IPTV Libertadores" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.9",
-            bestRating: "5",
-            reviewCount: "9430",
-          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
             lowPrice: "35",
-            highPrice: "280",
+            highPrice: "300",
             offerCount: PLANS.length,
             url: `${SITE_URL}/planos`,
             availability: "https://schema.org/InStock",
@@ -131,11 +125,11 @@ export const Route = createFileRoute("/")({
               price: p.price.replace(/[^\d]/g, ""),
               priceCurrency: "BRL",
               url: `${SITE_URL}/planos`,
-              availability: "https://schema.org/InStock",
-            })),
-          },
-        }),
-      },
+              availability: "https://schema.org/InStock"
+        }))
+        }
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -144,10 +138,10 @@ export const Route = createFileRoute("/")({
           mainEntity: HOME_FAQ.map((f) => ({
             "@type": "Question",
             name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -158,14 +152,14 @@ export const Route = createFileRoute("/")({
             "@type": "ListItem",
             position: i + 1,
             url: `${SITE_URL}/blog/${p.slug}`,
-            name: p.title,
-          })),
+            name: p.title
+        }))
+        })
+        },
+    ]
         }),
-      },
-    ],
-  }),
-  component: Index,
-});
+  component: Index
+        });
 
 function Index() {
   return (
@@ -245,23 +239,23 @@ function Index() {
                     {
                       league: "Copa Libertadores",
                       status: "4K / Full HD 60fps",
-                      detail: "Pré-Libertadores, Grupos, Oitavas, Quartas, Semi e Final",
-                    },
+                      detail: "Pré-Libertadores, Grupos, Oitavas, Quartas, Semi e Final"
+        },
                     {
                       league: "Copa Sul-Americana & Recopa",
                       status: "Grade Integral",
-                      detail: "Todos os jogos simultâneos com canais principais e backup",
-                    },
+                      detail: "Todos os jogos simultâneos com canais principais e backup"
+        },
                     {
                       league: "Futebol Nacional & Europeu",
                       status: "Sem PPV Extra",
-                      detail: "Brasileirão, Copa do Brasil, Champions, Premier e mais",
-                    },
+                      detail: "Brasileirão, Copa do Brasil, Champions, Premier e mais"
+        },
                     {
                       league: "Cinema & Entretenimento",
                       status: "35.000+ Canais & VOD",
-                      detail: "Filmes em lançamento, séries completas, Kids e Adulto (+18)",
-                    },
+                      detail: "Filmes em lançamento, séries completas, Kids e Adulto (+18)"
+        },
                   ].map((row) => (
                     <div
                       key={row.league}
@@ -424,7 +418,7 @@ function Index() {
               </h2>
               <p className="mt-4 text-base text-[#CBD5E1] sm:text-lg">
                 Ative agora seu teste grátis pelo WhatsApp ou garanta o plano anual de{" "}
-                <strong className="text-[#F8FAFC]">R$280</strong> para curtir a temporada
+                <strong className="text-[#F8FAFC]">R$300</strong> para curtir a temporada
                 continental inteira em 4K 60fps.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3.5 sm:flex-row">

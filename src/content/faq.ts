@@ -46,6 +46,6 @@ export const FULL_FAQ: FaqItem[] = [
   },
   {
     q: "Como funciona o pagamento e a renovação dos planos?",
-    a: "Você escolhe entre Mensal (R$35), Trimestral (R$90), Semestral (R$170) ou Anual (R$280), finaliza pelo checkout oficial via Pix, cartão ou boleto e recebe seus dados em minutos. Não há cobrança automática nem fidelidade: você renova quando quiser mantendo seus favoritos.",
+    a: "Você escolhe entre Mensal (R$35), Trimestral (R$100), Semestral (R$170) ou Anual (R$300), finaliza pelo checkout oficial via Pix, cartão ou boleto e recebe seus dados em minutos. Não há cobrança automática nem fidelidade: você renova quando quiser mantendo seus favoritos.",
   },
 ];

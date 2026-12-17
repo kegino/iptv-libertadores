@@ -82,16 +82,10 @@ export function Hero() {
 
         {/* Championship Social Proof Badge */}
         <div className="mt-8 inline-flex flex-wrap items-center justify-center gap-3 rounded-2xl border border-white/10 bg-[#070B19]/75 px-5 py-2.5 backdrop-blur-md">
-          <div className="flex items-center gap-1 text-[#F59E0B]" role="img" aria-label="Avaliação 4,9 de 5 estrelas">
-            {Array.from({ length: 5 }).map((_, idx) => (
-              <Star key={idx} className="size-4 fill-[#F59E0B] text-[#F59E0B]" aria-hidden="true" />
-            ))}
-          </div>
+          
           <span className="font-display text-sm font-bold text-[#F8FAFC]">4,9/5</span>
-          <span className="hidden h-4 w-px bg-[#F59E0B]/30 sm:inline-block" aria-hidden="true" />
           <span className="text-xs font-medium text-[#94A3B8] sm:text-sm">
-            Mais de <strong className="text-[#F8FAFC]">9.400 torcedores</strong> acompanhando a América
-          </span>
+            2 telas simultâneas inclusas e teste grátis de 4 horas sem cartão</span>
         </div>
       </div>
 

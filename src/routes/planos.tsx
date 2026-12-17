@@ -9,7 +9,7 @@ import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 const TITLE = "Planos IPTV Libertadores — A partir de R$35/mês em 4K 60fps";
 const DESCRIPTION =
-  "Confira os planos da IPTV Libertadores: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. 35.000+ canais, Libertadores, Sul-Americana, filmes e séries em 4K.";
+  "Confira os planos da IPTV Libertadores: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. 35.000+ canais, Libertadores, Sul-Americana, filmes e séries em 4K.";
 
 export const Route = createFileRoute("/planos")({
   head: () => ({
